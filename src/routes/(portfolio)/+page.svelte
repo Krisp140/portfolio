@@ -63,14 +63,13 @@
     <img src="{base}/images/kristian.JPG" alt="Photo of Kristian Praizner">
     <div class="profile-text">
       <p>
-        Hi, I'm Kristian &mdash; a developer interested in building clean, functional
-        software. I enjoy working across the stack, from crafting user interfaces
-        to designing backend systems.
+        Hi, I'm Kristian, a founding engineer at UnitZero. I build robotic systems and
+        the AI agents that run them. I studied AI and Decision Making at MIT.
       </p>
       <p>
-        When I'm not coding, you'll find me running, reading,
-        or working on side projects. Take a look around to see what I've been
-        working on.
+        This portfolio collects my data visualization work. My robotics and AI projects
+        are on <a href="https://kristianpraizner.com/#projects">my main site</a>. Outside
+        of work, you'll find me running or reading.
       </p>
     </div>
   </div>

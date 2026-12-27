@@ -10,7 +10,7 @@
   <h1>Contact</h1>
   <p>Have a question or want to get in touch? Fill out the form below and I'll get back to you.</p>
 
-  <form action="mailto:krisp@mit.edu" method="GET" enctype="text/plain">
+  <form action="mailto:kristianpraizner@yahoo.com" method="GET" enctype="text/plain">
     <div class="form-grid">
       <label for="email">Email</label>
       <input type="email" id="email" name="email" required placeholder="your@email.com">
