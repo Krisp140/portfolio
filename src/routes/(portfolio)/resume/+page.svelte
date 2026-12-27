@@ -31,12 +31,12 @@
 
     <a
       class="resume-link-panel resume-link-panel--doc"
-      href="{base}/Praizner%20resume%205.2.pdf?v=2"
+      href="{base}/Praizner%20resume%205.2.pdf?v=3"
       download
       rel="external"
     >
       <span class="panel-preview" aria-hidden="true">
-        <img src="{base}/images/resume.png?v=2" alt="" />
+        <img src="{base}/images/resume.png?v=3" alt="" />
       </span>
       <span class="panel-copy">
         <span class="panel-kicker">PDF Download</span>
